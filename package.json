@@ -1,0 +1,14 @@
+{
+  "name": "fantasy-world-cup-skill",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Reusable World Cup fantasy copilot skill plus local FIFA fantasy data scrapers.",
+  "type": "module",
+  "scripts": {
+    "sync:fifa": "node scripts/sync-fifa-to-json.mjs",
+    "check:data": "node scripts/check-data-status.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

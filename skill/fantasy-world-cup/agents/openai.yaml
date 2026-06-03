@@ -1,0 +1,4 @@
+version: 1
+display_name: Fantasy World Cup
+short_description: FIFA World Cup fantasy copilot that refreshes local FIFA data and uses Tinyfish for news and likely-starter research.
+default_prompt: Help with FIFA World Cup fantasy decisions using local FIFA player data as the source of truth and Tinyfish search/fetch for fresh team news.
